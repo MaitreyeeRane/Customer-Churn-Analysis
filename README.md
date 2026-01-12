@@ -1,9 +1,8 @@
-````md
 # 📊 Customer Churn Analysis (EDA & Machine Learning)
 
 ## 📌 Project Overview
 
-Customer churn is a critical business problem where organizations aim to identify customers who are likely to discontinue their services.  
+Customer churn is a critical business problem where organizations aim to identify customers who are likely to discontinue their services.
 This project performs **Exploratory Data Analysis (EDA)** and applies **Machine Learning techniques** to analyze customer behavior and predict churn.
 
 The objective is to uncover meaningful insights from data and build a predictive model that highlights the key factors influencing customer churn.
@@ -46,10 +45,10 @@ The project follows these key steps:
 
 1. Clone this repository
 2. Install the required dependencies:
+
    ```bash
    pip install -r requirements.txt
    ```
-````
 
 3. Open the Jupyter Notebook from the `Notebooks/` folder
 4. Run all cells sequentially
@@ -92,8 +91,4 @@ customer-churn-analysis/
 
 ## 👤 Author
 
-Maitreyee Rane
-
-```
-
-```
+**Maitreyee Rane**
