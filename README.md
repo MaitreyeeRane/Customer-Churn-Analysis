@@ -1,66 +1,99 @@
-\# Customer Churn Analysis (EDA \& ML)
+````md
+# 📊 Customer Churn Analysis (EDA & Machine Learning)
 
+## 📌 Project Overview
 
+Customer churn is a critical business problem where organizations aim to identify customers who are likely to discontinue their services.  
+This project performs **Exploratory Data Analysis (EDA)** and applies **Machine Learning techniques** to analyze customer behavior and predict churn.
 
-\## Project Overview
+The objective is to uncover meaningful insights from data and build a predictive model that highlights the key factors influencing customer churn.
 
-This project performs Exploratory Data Analysis (EDA) and Machine Learning
+---
 
-to understand and predict customer churn.
+## 📁 Dataset
 
+- Dataset provided in **CSV format**
+- Contains customer demographics, service usage, and churn-related information
+- Stored in the `Data/` directory
 
+---
 
-\## Dataset
+## 🔍 Workflow & Methodology
 
-\- CSV file containing customer information and churn labels
+The project follows these key steps:
 
-\- Stored in the `data/` folder
+- Data loading and preprocessing
+- Data cleaning and handling missing values
+- Exploratory Data Analysis (EDA) with visualizations
+- Feature engineering and encoding
+- Machine Learning model training
+- Model evaluation and performance analysis
 
+---
 
+## 🛠️ Technologies & Tools Used
 
-\## Steps Performed
+- **Python**
+- **Pandas**
+- **NumPy**
+- **Matplotlib**
+- **Seaborn**
+- **Scikit-learn**
 
-\- Data cleaning
+---
 
-\- Exploratory Data Analysis
+## ▶️ How to Run the Project
 
-\- Feature engineering
+1. Clone this repository
+2. Install the required dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+````
 
-\- Machine learning model training
+3. Open the Jupyter Notebook from the `Notebooks/` folder
+4. Run all cells sequentially
 
-\- Model evaluation
+---
 
+## 📈 Results & Insights
 
+The analysis and machine learning model identify key factors contributing to customer churn.
+These insights can help businesses design effective retention strategies and improve customer satisfaction.
 
-\## Technologies Used
+---
 
-\- Python
+## 📎 Project Structure
 
-\- Pandas
+```text
+customer-churn-analysis/
+│
+├── Data/
+│   └── WA_Fn-UseC_-Telco-Customer-Churn.csv
+│
+├── Notebooks/
+│   └── Churn_EDA_&_ML.ipynb
+│
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
 
-\- NumPy
+---
 
-\- Matplotlib
+## ✨ Future Improvements
 
-\- Seaborn
+- Experiment with additional machine learning models
+- Perform hyperparameter tuning
+- Analyze feature importance
+- Deploy the model as a web application
 
-\- Scikit-learn
+---
 
+## 👤 Author
 
+Maitreyee Rane
 
-\## How to Run
+```
 
-1\. Clone the repository
-
-2\. Install dependencies using `requirements.txt`
-
-3\. Open the notebook and run all cells
-
-
-
-\## Results
-
-The model helps identify key factors contributing to customer churn.
-
-
-
+```
